@@ -1,0 +1,166 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #3949ab;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+/* Form section */
+.task-form,
+.task-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form input,
+form select {
+    flex: 1;
+    min-width: 150px;
+}
+
+button {
+    background-color: #3949ab;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #283593;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Task list */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task span:nth-child(2) {
+    flex: 1;
+}
+
+/* Priority labels */
+.priority {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.low {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.medium {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.high {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Completed task */
+.completed span:nth-child(2) {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #3949ab;
+    color: white;
+}
+
+/* Responsive design for mobile */
+@media screen and (max-width: 600px) {
+
+    main {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    .task-form,
+    .task-section {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+    }
+
+    .task {
+        align-items: flex-start;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+    }
+
+    .task button {
+        padding: 8px;
+    }
+}
